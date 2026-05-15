@@ -52,7 +52,7 @@ export default function Header() {
       <header
         className={`sticky top-0 z-50 transition-all duration-300 ${
           scrolled
-            ? 'bg-navy-950/98 backdrop-blur-md shadow-xl shadow-navy-950/20'
+            ? 'bg-navy-950 shadow-2xl border-b border-white/10'
             : 'bg-navy-950'
         }`}
       >
@@ -108,19 +108,18 @@ export default function Header() {
               </a>
             </div>
 
-            {/* Mobile: phone + hamburger */}
-            <div className="flex md:hidden items-center gap-3">
+            {/* Mobile: phone icon + hamburger */}
+            <div className="flex md:hidden items-center gap-2">
               <a
                 href="tel:07700000000"
-                className="flex items-center gap-2 bg-orange-500 hover:bg-orange-600 text-white rounded-lg px-3 py-2 transition-colors duration-200"
-                aria-label="Call us"
+                className="w-10 h-10 flex items-center justify-center bg-orange-500 hover:bg-orange-600 text-white rounded-xl transition-colors duration-200 flex-shrink-0"
+                aria-label="Call 07700 000000"
               >
-                <Phone className="w-4 h-4" />
-                <span className="text-sm font-bold">07700 000000</span>
+                <Phone className="w-5 h-5" />
               </a>
               <button
                 onClick={() => setMobileOpen(!mobileOpen)}
-                className="w-10 h-10 flex items-center justify-center rounded-lg text-white hover:bg-navy-800 transition-colors duration-200"
+                className="w-10 h-10 flex items-center justify-center rounded-xl text-white hover:bg-navy-800 transition-colors duration-200 flex-shrink-0"
                 aria-label="Toggle menu"
               >
                 {mobileOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
